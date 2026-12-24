@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create a quiz — QuizArena</title><meta name="description" content="Build and publish your own trivia quiz in QuizArena Studio.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="create">
+<header class="top"><div class="wrap topbar">
+<a class="logo" href="index.html"><i>Q</i>Quiz<span>Arena</span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="home">Home</a><a href="quizzes.html" data-nav="quizzes">Quizzes</a><a href="leaderboard.html" data-nav="leaderboard">Leaderboard</a><a href="create.html" data-nav="create">Create</a><a href="pricing.html" data-nav="pricing">Pricing</a><a href="about.html" data-nav="about">About</a></nav>
+<button id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authArea" style="display:flex;gap:8px"></span>
+</div></header>
+
+<main><section><div class="wrap" style="max-width:860px">
+<div class="eyebrow">QuizArena Studio</div><h2>Create your own quiz</h2>
+<p class="lead">Write at least three questions, mark the correct answers, and publish instantly. Friends can play it right from your arena.</p>
+<form id="createForm">
+<label style="font-weight:750;display:block;margin:18px 0 6px">Quiz title</label>
+<input class="in" id="qTitle" style="width:100%" placeholder="e.g. Our Family Eid Quiz">
+<label style="font-weight:750;display:block;margin:18px 0 6px">Category</label>
+<select class="in" id="qCat" style="width:100%"></select>
+<label style="font-weight:750;display:block;margin:18px 0 6px">Short description</label>
+<textarea class="in" id="qDesc" rows="2" style="width:100%" placeholder="What makes this quiz fun?"></textarea>
+<div id="questionsBox" style="margin-top:24px"></div>
+<div class="actions" style="margin-top:20px">
+<button type="button" class="btn ghost" id="addQ">＋ Add question</button>
+<button type="submit" class="btn lime">🚀 Publish quiz</button></div>
+</form>
+<div id="myQuizzes" style="margin-top:40px"></div>
+</div></section></main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><i>Q</i>Quiz<span>Arena</span></a>
+<p>Play. Learn. Compete. Ten-question trivia battles across science, history, sport, cinema and Bangladesh — with streaks, badges and a leaderboard worth climbing.</p></div>
+<div><h4>Play</h4><ul><li><a href="quizzes.html">All quizzes</a></li><li><a href="leaderboard.html">Leaderboard</a></li><li><a href="create.html">Create a quiz</a></li><li><a href="pricing.html">Arena Pro</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="dashboard.html">My dashboard</a></li></ul></div>
+<div><h4>Friday Quiz Letter</h4><p>One fresh quiz and the week's top scores, every Friday.</p>
+<form class="newsletter" id="newsletterForm"><input type="email" name="email" placeholder="Your email address" aria-label="Email"><button class="btn small lime" type="submit">Join</button></form></div>
+</div><p style="margin-top:36px;opacity:.75">© 2026 QuizArena. Made for curious minds in Bangladesh and beyond.</p></div></footer>
+<script src="app.js"></script></body></html>

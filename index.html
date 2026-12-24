@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play. Learn. Compete. — QuizArena</title><meta name="description" content="QuizArena — timed trivia battles with streaks, badges, lifelines and a live-feeling leaderboard.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+<header class="top"><div class="wrap topbar">
+<a class="logo" href="index.html"><i>Q</i>Quiz<span>Arena</span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="home">Home</a><a href="quizzes.html" data-nav="quizzes">Quizzes</a><a href="leaderboard.html" data-nav="leaderboard">Leaderboard</a><a href="create.html" data-nav="create">Create</a><a href="pricing.html" data-nav="pricing">Pricing</a><a href="about.html" data-nav="about">About</a></nav>
+<button id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authArea" style="display:flex;gap:8px"></span>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<div class="eyebrow">🧠 Bangladesh's trivia arena</div>
+<h1>Ten questions.<br>One clock.<br><span class="hl">All glory.</span></h1>
+<p class="lead">Battle through science, history, sport, cinema and Sonar Bangla quizzes. Answer fast, build streaks, spend lifelines wisely and climb the leaderboard — every point becomes XP.</p>
+<div class="actions"><a class="btn lime" href="quizzes.html">▶ Start playing</a><a class="btn ghost" href="create.html">✏️ Create a quiz</a></div>
+<div class="stat-row"><div><b>18</b><span>arena quizzes</span></div><div><b>80+</b><span>hand-written questions</span></div><div><b>612k</b><span>games played</span></div><div><b>4.8★</b><span>player rating</span></div></div>
+</div><img class="hero-img" src="images/hero.jpg" alt="Friends laughing together at a QuizArena team quiz night"></div></section>
+
+<section style="padding-top:10px"><div class="wrap"><div class="daily" id="dailyBox"></div></div></section>
+
+<section><div class="wrap"><div class="eyebrow">Pick your battlefield</div><h2>Eight categories, endless bragging rights</h2>
+<div class="grid g4" id="catGrid"></div></div></section>
+
+<section style="background:var(--surface);border-block:1px solid var(--line)"><div class="wrap">
+<div class="eyebrow">Most played</div><h2>Trending in the arena</h2>
+<div class="grid g3" id="featuredGrid"></div>
+<p style="text-align:center;margin-top:28px"><a class="btn" href="quizzes.html">Browse all 18 quizzes →</a></p></div></section>
+
+<section><div class="wrap"><div class="eyebrow">How it works</div><h2>From first question to podium</h2>
+<div class="grid g3">
+<article class="card"><div class="thumb"><img src="images/students.jpg" alt="Students choosing a quiz together"></div><div class="body"><h3>1 · Pick a quiz</h3><p class="meta">Choose a category and difficulty. Every quiz is 10 questions with a countdown on each one.</p></div></article>
+<article class="card"><div class="thumb"><img src="images/focus.jpg" alt="Player concentrating on a timed question"></div><div class="body"><h3>2 · Beat the clock</h3><p class="meta">Correct answers earn 100 points plus a speed bonus. Streaks of three or more add 50 extra points each.</p></div></article>
+<article class="card"><div class="thumb"><img src="images/trophy.jpg" alt="Champion lifting a trophy"></div><div class="body"><h3>3 · Climb &amp; collect</h3><p class="meta">Points become XP. Unlock badges, grow your day streak and chase the top of the leaderboard.</p></div></article>
+</div>
+<div id="myStats" style="margin-top:34px"></div></div></section>
+
+<section style="background:var(--surface);border-block:1px solid var(--line)"><div class="wrap grid g2" style="align-items:start">
+<div><div class="eyebrow">Leaderboard</div><h2>This week's champions</h2>
+<table><thead><tr><th>#</th><th>Player</th><th>Streak</th><th>XP</th></tr></thead><tbody id="leaderPreview"></tbody></table>
+<p style="margin-top:18px"><a class="btn ghost" href="leaderboard.html">See the full leaderboard →</a></p></div>
+<div><div class="eyebrow">Player stories</div><h2>Loved across Bangladesh</h2>
+<div class="review-row"><b>⭐⭐⭐⭐⭐ Ayesha S., Narail</b><p class="meta">"Sonar Bangla is our family Friday ritual now. The explanations after each answer teach us something new every round."</p></div>
+<div class="review-row"><b>⭐⭐⭐⭐⭐ Tanvir A., Khulna</b><p class="meta">"The speed bonus makes it addictive. I went from Level 3 to Level 9 chasing the weekly podium."</p></div>
+<div class="review-row"><b>⭐⭐⭐⭐⭐ Farhana R., Sylhet</b><p class="meta">"I build a quiz for my students every week in the Studio. They beg for rematches."</p></div></div>
+</div></section>
+
+<section><div class="wrap" style="max-width:820px"><div class="eyebrow">Questions</div><h2>Before you play</h2><div class="faq-item"><button class="faq-q">Is QuizArena free to play?<span>▾</span></button><div class="faq-a">Yes. Every arena quiz, the Daily Challenge, streaks, badges and the leaderboard are free forever on the Free Player plan. Arena Pro adds unlimited custom quizzes, analytics and tournaments.</div></div><div class="faq-item"><button class="faq-q">How is my score calculated?<span>▾</span></button><div class="faq-a">Each correct answer earns 100 points, plus 5 points per second left on the clock, plus a 50-point bonus for every answer in a streak of three or more. Fast and accurate wins.</div></div><div class="faq-item"><button class="faq-q">What are lifelines?<span>▾</span></button><div class="faq-a">Every quiz gives you three one-time lifelines: 50:50 removes two wrong answers, +10 seconds extends the clock, and Skip moves on without breaking your score.</div></div><div class="faq-item"><button class="faq-q">Can I create my own quiz?<span>▾</span></button><div class="faq-a">Yes — QuizArena Studio lets you write questions, set the correct answers and publish instantly. Free Player includes 2 custom quizzes; Arena Pro is unlimited.</div></div><div class="faq-item"><button class="faq-q">How do streaks and XP work?<span>▾</span></button><div class="faq-a">Finish at least one quiz a day to grow your day streak. Every point you score becomes XP, and every 1,000 XP raises your player level.</div></div><div class="faq-item"><button class="faq-q">Which payment methods do you accept?<span>▾</span></button><div class="faq-a">bKash, Nagad and debit/credit cards. Plans renew automatically and can be cancelled anytime from your dashboard.</div></div>
+<p style="text-align:center"><a class="btn ghost" href="faq.html">All frequently asked questions →</a></p></div></section>
+</main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><i>Q</i>Quiz<span>Arena</span></a>
+<p>Play. Learn. Compete. Ten-question trivia battles across science, history, sport, cinema and Bangladesh — with streaks, badges and a leaderboard worth climbing.</p></div>
+<div><h4>Play</h4><ul><li><a href="quizzes.html">All quizzes</a></li><li><a href="leaderboard.html">Leaderboard</a></li><li><a href="create.html">Create a quiz</a></li><li><a href="pricing.html">Arena Pro</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="dashboard.html">My dashboard</a></li></ul></div>
+<div><h4>Friday Quiz Letter</h4><p>One fresh quiz and the week's top scores, every Friday.</p>
+<form class="newsletter" id="newsletterForm"><input type="email" name="email" placeholder="Your email address" aria-label="Email"><button class="btn small lime" type="submit">Join</button></form></div>
+</div><p style="margin-top:36px;opacity:.75">© 2026 QuizArena. Made for curious minds in Bangladesh and beyond.</p></div></footer>
+<script src="app.js"></script></body></html>

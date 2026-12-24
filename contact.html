@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — QuizArena</title><meta name="description" content="Talk to the QuizArena team.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact">
+<header class="top"><div class="wrap topbar">
+<a class="logo" href="index.html"><i>Q</i>Quiz<span>Arena</span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav class="links"><a href="index.html" data-nav="home">Home</a><a href="quizzes.html" data-nav="quizzes">Quizzes</a><a href="leaderboard.html" data-nav="leaderboard">Leaderboard</a><a href="create.html" data-nav="create">Create</a><a href="pricing.html" data-nav="pricing">Pricing</a><a href="about.html" data-nav="about">About</a></nav>
+<button id="themeBtn" aria-label="Toggle theme">🌙</button>
+<span id="authArea" style="display:flex;gap:8px"></span>
+</div></header>
+
+<main><section><div class="wrap grid g2" style="align-items:start">
+<div><div class="eyebrow">Contact</div><h2>Talk to the arena team</h2>
+<p class="lead">Question disputes, classroom plans, partnership ideas — we reply within one working day.</p>
+<div class="review-row"><b>📧 Email</b><p class="meta">hello@quizarena.example · support@quizarena.example</p></div>
+<div class="review-row"><b>📞 Phone</b><p class="meta">+880 1700-000000 (Sat–Thu, 9am–6pm)</p></div>
+<div class="review-row"><b>📍 Studio</b><p class="meta">Level 4, Knowledge Tower, Dhaka 1212, Bangladesh</p></div>
+<img src="images/celebrate.jpg" alt="Players celebrating a win" style="border-radius:22px;height:230px;width:100%;object-fit:cover;margin-top:8px"></div>
+<form class="form-card" id="contactForm" style="margin:0">
+<h3 style="margin-top:0">Send a message</h3>
+<label>Your name</label><input class="in" name="name" placeholder="Full name">
+<label>Email</label><input class="in" name="email" type="email" placeholder="you@example.com">
+<label>Topic</label><select class="in" name="topic"><option>General question</option><option>Question dispute</option><option>Classroom plan</option><option>Partnership</option><option>Technical support</option></select>
+<label>Message</label><textarea class="in" name="message" rows="5" placeholder="How can we help?"></textarea>
+<button class="btn lime" type="submit">Send message 💌</button></form>
+</div></section></main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><i>Q</i>Quiz<span>Arena</span></a>
+<p>Play. Learn. Compete. Ten-question trivia battles across science, history, sport, cinema and Bangladesh — with streaks, badges and a leaderboard worth climbing.</p></div>
+<div><h4>Play</h4><ul><li><a href="quizzes.html">All quizzes</a></li><li><a href="leaderboard.html">Leaderboard</a></li><li><a href="create.html">Create a quiz</a></li><li><a href="pricing.html">Arena Pro</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="dashboard.html">My dashboard</a></li></ul></div>
+<div><h4>Friday Quiz Letter</h4><p>One fresh quiz and the week's top scores, every Friday.</p>
+<form class="newsletter" id="newsletterForm"><input type="email" name="email" placeholder="Your email address" aria-label="Email"><button class="btn small lime" type="submit">Join</button></form></div>
+</div><p style="margin-top:36px;opacity:.75">© 2026 QuizArena. Made for curious minds in Bangladesh and beyond.</p></div></footer>
+<script src="app.js"></script></body></html>
